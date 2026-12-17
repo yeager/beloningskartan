@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Reward chart with earned stars</title>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8b744"/><stop offset="1" stop-color="#bd761d"/></linearGradient></defs>
+<rect x="8" y="12" width="112" height="110" rx="25" fill="#a96b1c"/>
+<rect x="8" y="6" width="112" height="110" rx="25" fill="url(#bg)"/>
+<rect x="26" y="26" width="76" height="74" rx="9" fill="#fff9e8"/>
+<path d="m64 32 6 13 14 2-10 10 2 14-12-7-13 7 3-14-11-10 15-2Z" fill="#edb433"/>
+<path d="M39 83h50" stroke="#e9d8b2" stroke-width="8" stroke-linecap="round"/>
+<path d="M39 83h31" stroke="#49ab8c" stroke-width="8" stroke-linecap="round"/>
+<circle cx="93" cy="95" r="17" fill="#377e69"/>
+<path d="m85 95 6 6 11-13" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
